@@ -54,8 +54,17 @@ a{color:inherit}
 
 .logo-header{width:36px;height:36px;display:block;flex:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
 @media(max-width:560px){
-  .strip-atas .wrap{gap:4px 16px}
-  .logo-header{width:40px;height:40px;order:99;margin-left:auto}
+  .strip-atas{font-size:13.5px;line-height:1.4}
+  .strip-atas .wrap{
+    display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:3px;
+    align-items:center;padding-top:12px;padding-bottom:12px;
+  }
+  .strip-atas .wrap>*{grid-column:1}
+  .strip-atas .wrap>.logo-header{
+    grid-column:2;grid-row:1/4;align-self:center;justify-self:end;
+    width:54px;height:54px;margin:0;
+  }
+  .strip-wa{justify-self:start}
 }
 /* hero = papan nama */
 .hero{padding:34px 0 46px;border-bottom:6px solid var(--kulit)}
